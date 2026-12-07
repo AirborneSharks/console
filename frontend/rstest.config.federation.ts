@@ -49,6 +49,8 @@ export default defineConfig({
       },
     }),
   ],
+  // The current Federation adapter expects the webpack runtime.
+  tools: { rspack: { experiments: { runtimeMode: 'webpack' } } },
   performance: {
     buildCache: true,
   },
